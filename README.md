@@ -1,2 +1,2 @@
 # Rice-Business-Performance-MIS-Dashboard
-The project focuses on a rice processing and wholesale business operating across domestic and export markets.
+The goal was to build an integrated MIS dashboard that brings together key business functions — Sales, Procurement, Production, Expenses and Inventory — and provides a consolidated view of business performance.
